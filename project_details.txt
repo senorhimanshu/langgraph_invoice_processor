@@ -1,0 +1,10 @@
+Project Architecture
+
+storage folder -> watch the folder -> read the folder -> OCR (Optical Character Recognition) -> Cleaning -> Data Validation -> Data formatting -> 
+data insertion into database -> send Notification
+
+Multi-agent system
+
+Requirement:
+LLM
+Framework - Langgraph
